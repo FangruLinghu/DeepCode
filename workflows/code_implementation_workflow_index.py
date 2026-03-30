@@ -645,7 +645,7 @@ Requirements:
         )
 
     async def _call_llm_with_tools(
-        self, client, client_type, system_message, messages, tools, max_tokens=8192
+        self, client, client_type, system_message, messages, tools, max_tokens=16384
     ):
         """Call LLM with tools"""
         try:

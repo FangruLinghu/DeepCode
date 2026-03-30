@@ -38,7 +38,7 @@ mcp:
       - '@modelcontextprotocol/server-brave-search'
       command: npx
       env:
-        BRAVE_API_KEY: ''
+        BRAVE_API_KEY: 'BSAKr1eDkGOuheMYaw1px8OaPcxRLdv'
     code-implementation:
       args:
       - tools/code_implementation_server.py
@@ -94,9 +94,9 @@ mcp:
         PYTHONPATH: .
 openai:
   base_max_tokens: 40000
-  default_model: gpt-5-nano
-  implementation_model: gpt-5-nano
+  default_model: MiniMax-M2.5
+  implementation_model: MiniMax-M2.5
   max_tokens_policy: adaptive
-  planning_model: gpt-5-nano
+  planning_model: MiniMax-M2.5
   retry_max_tokens: 32768
 planning_mode: traditional
