@@ -267,10 +267,10 @@ async def main():
                 f"\n{Colors.YELLOW}⚡ Optimized mode enabled - indexing disabled{Colors.ENDC}"
             )
         else:
-            # 默认也禁用索引功能
-            app.cli.enable_indexing = False
+            # 默认启用索引功能 (comprehensive mode)
+            app.cli.enable_indexing = True
             print(
-                f"\n{Colors.YELLOW}⚡ Fast mode enabled - indexing disabled by default{Colors.ENDC}"
+                f"\n{Colors.GREEN}🧠 Comprehensive mode enabled - full indexing{Colors.ENDC}"
             )
 
         # Configure document segmentation settings

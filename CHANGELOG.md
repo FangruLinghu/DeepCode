@@ -8,6 +8,7 @@ All notable changes to DeepCode will be documented in this file.
 - Increase per-call max_tokens from 8192 to 16384 in both workflow files to accommodate reasoning models (e.g. MiniMax M2.5) that use tokens for `<think>` blocks
 - Upgrade openai SDK from 2.15.0 to 2.30.0 in deepcode conda env
 - Configure MiniMax M2.5 as LLM provider via OpenAI-compatible endpoint
+- Enable comprehensive mode (indexing) by default in CLI — `--optimized` flag disables it
 
 ---
 

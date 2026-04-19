@@ -1,0 +1,37 @@
+# Requirements for Robust CLIP Reproduction
+# Core deep learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# CLIP and transformers
+transformers>=4.30.0
+open-clip-torch>=2.0.0
+clip-benchmark>=0.1.0
+
+# Image processing
+pillow>=9.0.0
+Pillow-SIMD>=9.0.0
+
+# Scientific computing
+numpy>=1.21.0
+scipy>=1.9.0
+
+# Progress and logging
+tqdm>=4.60.0
+pyyaml>=6.0
+
+# Evaluation metrics
+# For CIDEr (COCO captioning)
+pycocoevalcap>=1.4
+
+# For VQA
+# vqa>=2.0 (may require older Python)
+
+# Logging
+tensorboard>=2.11.0
+
+# Checkpointing
+submitit>=1.4.0
+
+# ImageNet dataset (will be downloaded automatically by torchvision)
+# or use: wget https://image-net.org/image/ILSVRC2012/ILSVRC2012_img_train.tar
