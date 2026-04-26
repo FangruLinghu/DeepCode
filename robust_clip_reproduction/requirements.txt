@@ -10,7 +10,7 @@ clip-benchmark>=0.1.0
 
 # Image processing
 pillow>=9.0.0
-Pillow-SIMD>=9.0.0
+Pillow-SIMD>=9.5.0.post2
 
 # Scientific computing
 numpy>=1.21.0
