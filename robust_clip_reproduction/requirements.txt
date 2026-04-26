@@ -28,7 +28,7 @@ pycocoevalcap>=1.4
 # vqa>=2.0 (may require older Python)
 
 # Logging
-tensorboard>=2.11.0
+tensorboard>=2.20.0
 
 # Checkpointing
 submitit>=1.4.0
