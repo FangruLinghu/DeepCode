@@ -6,7 +6,7 @@ asyncio-mqtt
 docling
 
 # New UI Backend Dependencies
-fastapi>=0.104.0
+fastapi>=0.128.8
 google-genai
 mcp-agent
 mcp-server-git
