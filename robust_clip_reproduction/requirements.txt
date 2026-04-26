@@ -6,7 +6,7 @@ torchvision>=0.15.0
 # CLIP and transformers
 transformers>=4.30.0
 open-clip-torch>=2.0.0
-clip-benchmark>=0.1.0
+clip-benchmark>=1.6.2
 
 # Image processing
 pillow>=9.0.0
